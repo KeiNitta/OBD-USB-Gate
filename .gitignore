@@ -1,0 +1,15 @@
+# KiCad local settings, locks and backups
+*.kicad_prl
+*.lck
+*-backups/
+fp-info-cache
+\#auto_saved_files\#
+_autosave-*
+
+# Blender backups, local build exports and Python caches
+*.blend[0-9]
+/build/
+__pycache__/
+*.py[cod]
+Thumbs.db
+desktop.ini
